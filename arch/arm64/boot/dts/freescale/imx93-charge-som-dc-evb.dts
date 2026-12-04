@@ -209,7 +209,7 @@
 
 &gpio4 {
 	pinctrl-names = "default";
-	pinctrl-0 = <&pinctrl_gpio4>, <&pinctrl_hog4>, <&pinctrl_ws2812b>;
+	pinctrl-0 = <&pinctrl_gpio4>, <&pinctrl_hog4>;
 	// 30 pins (0..29)
 	gpio-line-names = "USB1_ID", "", "RTC_nINT", "USB2_OC", "USB1_OC", "", "PCIe_N_RESET", "DL_REQ_INTR_SPI", "USB2_PWREN", "nPLC_RESET_INT", \
 			  "", "WS2812B", "SAFETY_BOOTMODE_SET", "USB1_PWREN_GPIO", "", "", "DISPLAY_EN", "", "", "", \
@@ -381,12 +381,6 @@
 			MX93_PAD_DAP_TDI__LPUART5_RX		0x31e // drive strength: X4, slew rate: slightly fast, pull up
 			MX93_PAD_DAP_TDO_TRACESWO__LPUART5_TX	0x30e // drive strength: X3, slew rate: slightly fast, pull up
 			MX93_PAD_DAP_TMS_SWDIO__LPUART5_RTS_B	0x31e // drive strength: X4, slew rate: slightly fast, pull up
-		>;
-	};
-
-	pinctrl_ws2812b: ws2812b {
-		fsl,pins = <
-			MX93_PAD_ENET1_RD1__GPIO4_IO11		0x31e // WS2812B
 		>;
 	};
 
