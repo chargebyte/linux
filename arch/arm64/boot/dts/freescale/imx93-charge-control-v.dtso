@@ -442,12 +442,6 @@
 		>;
 	};
 
-	pinctrl_ws2812b: ws2812bgrp {
-		fsl,pins = <
-			MX93_PAD_ENET2_RD2__FLEXIO2_FLEXIO26	0x31e // WS2812B
-		>;
-	};
-
 	pinctrl_backlight: backlight_grp {
 		fsl,pins = <
 			MX93_PAD_GPIO_IO18__TPM5_CH2		0x31e // BACKLIGHT_PWM
